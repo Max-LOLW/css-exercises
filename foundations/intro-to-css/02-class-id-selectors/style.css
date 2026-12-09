@@ -1,1 +1,18 @@
-/* Add CSS Styling */
+.odd {
+    background-color: rgb(255, 167, 166);
+    font-family: Verdana, "DejaVu Sans", sans-serif;
+}
+
+#numberTwoID {
+    color: rgb(0, 3, 254);
+    font-size: 36px;
+}
+
+.numberThreeClass, #numberFourID {
+    font-size: 24px;
+}
+
+#numberFourID {
+    background-color: rgb(129, 255, 129);
+}
+
