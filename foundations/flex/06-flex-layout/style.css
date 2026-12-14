@@ -1,14 +1,63 @@
 @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
 
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  color: gray;
+}
+
 body {
   height: 100vh;
   margin: 0;
   overflow: hidden;
   font-family: Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+a {
+  text-decoration: none;
+  /* color: grey; */
+}
+
+ul {
+  list-style-type: none;
 }
 
 img {
   width: 600px;
+}
+
+.divContainer.header {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px;
+}
+
+.left-links, .right-links {
+  display: flex;
+  gap: 15px;
+}
+
+.divContainer.contentOne {
+  display: flex;
+  border: 1px solid white;
+  padding: 10px;
+  flex: 1;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.divContainer.img, .divContainer.input, .divContainer.buttons {
+  display: flex;
+  justify-content: center;
+  margin: 10px;
+}
+
+.buttons {
+  gap: 5px;
 }
 
 button {
@@ -16,6 +65,8 @@ button {
   border: none;
   border-radius: 8px;
   background: #eee;
+  padding: 10px;
+  color: black;
 }
 
 input {
@@ -24,3 +75,11 @@ input {
   padding: 8px 24px;
   width: 400px;
 }
+
+.divContainer.footer {
+  background-color: #eeeeee;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+}
+
